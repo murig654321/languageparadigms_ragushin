@@ -2,7 +2,7 @@ import telebot
 import webbrowser
 from telebot import types
 
-bot = telebot.TeleBot('8326816053:AAFIW480UvqH4GQG0VJxjQVGZgj_NGzFGwE')
+bot = telebot.TeleBot('tbotid')
 
 buttons_list = ['перейти на сайт', 'удалить фото', 'редактировать текст']
 
